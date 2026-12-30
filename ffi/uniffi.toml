@@ -1,0 +1,9 @@
+[bindings.kotlin]
+package_name = "dev.balikeyboard.core"
+android = true
+generate_immutable_records = true
+
+[bindings.swift]
+module_name = "AksaraCore"
+ffi_module_name = "AksaraFFI"
+generate_immutable_records = true

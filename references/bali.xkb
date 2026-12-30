@@ -1,0 +1,53 @@
+// Aksara Bali direct Unicode QWERTY. Based on PanLex/Bali Simbar key positions.
+default partial alphanumeric_keys
+xkb_symbols "basic" {
+    include "us(basic)"
+    include "level3(ralt_switch)"
+    name[Group1] = "Balinese";
+    key <AD01> { type[Group1]="FOUR_LEVEL", [ U1B02, U1B45, U1B47, U1B47 ] };
+    key <AD02> { type[Group1]="FOUR_LEVEL", [ U1B2F, U1B46, U1B4A, U1B4A ] };
+    key <AD03> { type[Group1]="FOUR_LEVEL", [ U1B42, U1B3E, U1B0F, U1B10 ] };
+    key <AD04> { type[Group1]="FOUR_LEVEL", [ U1B2D, U1B0B, U1B3A, U1B0C ] };
+    key <AD05> { type[Group1]="FOUR_LEVEL", [ U1B22, U1B23, U1B1D, U1B1E ] };
+    key <AD06> { type[Group1]="FOUR_LEVEL", [ U1B2C, U1B4C, U1B01, U1B01 ] };
+    key <AD07> { type[Group1]="FOUR_LEVEL", [ U1B38, U1B39, U1B09, U1B0A ] };
+    key <AD08> { type[Group1]="FOUR_LEVEL", [ U1B36, U1B37, U1B07, U1B08 ] };
+    key <AD09> { type[Group1]="FOUR_LEVEL", [ U1B40, U1B3F, U1B11, U1B12 ] };
+    key <AD10> { type[Group1]="FOUR_LEVEL", [ U1B27, U1B28, U1B5A, U1B5C ] };
+    key <AD11> { type[Group1]="FOUR_LEVEL", [ U1B31, U1B34, U1B5B, U1B7D ] };
+    key <AD12> { type[Group1]="FOUR_LEVEL", [ U1B30, U1B00, U1B5C, U1B7E ] };
+    key <AC01> { type[Group1]="FOUR_LEVEL", [ U1B05, U1B35, U1B06, U1B06 ] };
+    key <AC02> { type[Group1]="FOUR_LEVEL", [ U1B32, U1B31, U1B30, U1B34 ] };
+    key <AC03> { type[Group1]="FOUR_LEVEL", [ U1B24, U1B25, U1B1F, U1B20 ] };
+    key <AC04> { type[Group1]="FOUR_LEVEL", [ U1B16, U1B48, U1B4B, U1B4B ] };
+    key <AC05> { type[Group1]="FOUR_LEVEL", [ U1B15, U1B17, U1B02, U1B03 ] };
+    key <AC06> { type[Group1]="FOUR_LEVEL", [ U1B33, U1B04, U1B03, U1B04 ] };
+    key <AC07> { type[Group1]="FOUR_LEVEL", [ U1B1A, U1B1B, U1B1C, U1B4C ] };
+    key <AC08> { type[Group1]="FOUR_LEVEL", [ U1B13, U1B14, U1B46, U1B46 ] };
+    key <AC09> { type[Group1]="FOUR_LEVEL", [ U1B2E, U1B0D, U1B3C, U1B0E ] };
+    key <AC10> { type[Group1]="FOUR_LEVEL", [ U1B03, U1B5D, U1B5C, U1B3B ] };
+    key <AC11> { type[Group1]="FOUR_LEVEL", [ U1B04, U1B01, U1B00, U1B3D ] };
+    key <AB01> { type[Group1]="FOUR_LEVEL", [ U1B1C, U1B4A, U1B4C, U1B4C ] };
+    key <AB02> { type[Group1]="FOUR_LEVEL", [ U1B21, U1B1E, U1B20, U1B20 ] };
+    key <AB03> { type[Group1]="FOUR_LEVEL", [ U1B18, U1B19, U1B34, U1B34 ] };
+    key <AB04> { type[Group1]="FOUR_LEVEL", [ U1B2A, U1B49, U1B48, U1B48 ] };
+    key <AB05> { type[Group1]="FOUR_LEVEL", [ U1B29, U1B2A, U1B02, U1B02 ] };
+    key <AB06> { type[Group1]="FOUR_LEVEL", [ U1B26, U1B21, U1B17, U1B02 ] };
+    key <AB07> { type[Group1]="FOUR_LEVEL", [ U1B2B, U1B43, U1B41, U1B43 ] };
+    key <AB08> { type[Group1]="FOUR_LEVEL", [ U1B5E, U1B5A, U1B4E, U1B7F ] };
+    key <AB09> { type[Group1]="FOUR_LEVEL", [ U1B5F, U1B5B, U1B4F, U1B4F ] };
+    key <AB10> { type[Group1]="FOUR_LEVEL", [ U1B44, U1B5D, U200C, U200C ] };
+    key <BKSL> { type[Group1]="FOUR_LEVEL", [ U1B17, U1B28, U1B60, U1B47 ] };
+    key <TLDE> { type[Group1]="FOUR_LEVEL", [ U1B1D, U1B1E, U1B00, U1B01 ] };
+    key <AE01> { [ U1B51, 1 ] };
+    key <AE02> { [ U1B52, 2 ] };
+    key <AE03> { [ U1B53, 3 ] };
+    key <AE04> { [ U1B54, 4 ] };
+    key <AE05> { [ U1B55, 5 ] };
+    key <AE06> { [ U1B56, 6 ] };
+    key <AE07> { [ U1B57, 7 ] };
+    key <AE08> { [ U1B58, 8 ] };
+    key <AE09> { [ U1B59, 9 ] };
+    key <AE10> { [ U1B50, 0 ] };
+    key <AE11> { [ U1B60, underscore ] };
+};

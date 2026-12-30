@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Bali Keyboard</string>
+    <string name="keyboard_latin" translatable="false">Bali Latin</string>
+    <string name="keyboard_qwerty" translatable="false">Bali QWERTY</string>
+    <string name="step_enable">1. Turn keyboards on or off</string>
+    <string name="step_choose">2. Choose a keyboard</string>
+    <string name="try_hint">Try typing here</string>
+    <string name="settings">Settings</string>
+    <string name="opt_readings">Show readings above suggestions</string>
+    <string name="opt_keep_latin">Bali Latin: keep Latin text, suggest words</string>
+    <string name="opt_autocorrect">Correct typos</string>
+    <string name="opt_learn">Remember my words</string>
+    <string name="about">The keyboard works offline and has no internet permission.\n\nA dotted underline marks a spelling built by rules that nobody has checked yet.\n\nWords: Balinese Wikipedia, Wikisource and Wiktionary (CC BY-SA 4.0), FineWeb-2 (ODC-By), Kamus Bali–Indonesia, Balai Bahasa Bali, 2016 (CC BY-NC 4.0). Emoji list: Unicode 17.0 (Unicode License v3). Font: Noto Sans Balinese (OFL 1.1). The QWERTY layout is based on Aksara Bali by PanLex (MIT).</string>
+    <string name="key_shift">Shift</string>
+    <string name="key_backspace">Delete</string>
+    <string name="key_enter">Enter</string>
+    <string name="key_next">Next keyboard</string>
+    <string name="key_space">Space</string>
+    <string name="key_symbols">Symbols</string>
+    <string name="not_verified">not verified</string>
+    <string name="on">on</string>
+    <string name="off">off</string>
+    <string name="hints">Latin letters on Bali QWERTY keys</string>
+    <string name="hints_sound">Sound: ta, tha, ṭa</string>
+    <string name="hints_key">Computer key: t, r, x</string>
+    <string name="hints_none">None</string>
+    <string name="forget">Forget all words</string>
+    <string name="forget_question">Forget all words?</string>
+    <string name="forget_word">Forget word</string>
+    <string name="key_emoji">Emoji</string>
+    <string name="key_letters">Letters</string>
+    <string name="emoji_recent">Recent</string>
+    <string name="emoji_people">Smileys and people</string>
+    <string name="emoji_nature">Animals and nature</string>
+    <string name="emoji_food">Food and drink</string>
+    <string name="emoji_activity">Activities</string>
+    <string name="emoji_travel">Travel and places</string>
+    <string name="emoji_objects">Objects</string>
+    <string name="emoji_symbols">Symbols</string>
+    <string name="emoji_flags">Flags</string>
+</resources>

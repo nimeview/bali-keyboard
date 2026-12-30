@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="icon_background">#1F6F68</color>
+    <color name="board">#E9EBF0</color>
+    <color name="key">#FFFFFF</color>
+    <color name="special">#D3D7E0</color>
+    <color name="pressed">#BEC4D0</color>
+    <color name="accent">#0B57D0</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="text">#1B1B1F</color>
+    <color name="muted">#5B5E66</color>
+    <color name="divider">#C4C8D1</color>
+    <color name="bubble">#FFFFFF</color>
+</resources>

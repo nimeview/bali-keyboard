@@ -1,0 +1,52 @@
+# Проект Xcode для macOS. Создать: brew install xcodegen && xcodegen
+# Написан в Linux и там не проверялся.
+name: BaliKeyboard
+options:
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CODE_SIGN_STYLE: Automatic
+    GENERATE_INFOPLIST_FILE: YES
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    LIBRARY_SEARCH_PATHS: $(SRCROOT)/lib
+packages:
+  Shared:
+    path: .
+targets:
+  BaliKeyboardApp:
+    type: application
+    platform: iOS
+    sources: [Sources/BaliKeyboard]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.balikeyboard
+        INFOPLIST_FILE: Info/App.plist
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    dependencies:
+      - target: LatinKeyboardExtension
+      - target: QwertyKeyboardExtension
+  LatinKeyboardExtension:
+    type: app-extension
+    platform: iOS
+    sources: [Sources/LatinKeyboard]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.balikeyboard.latin
+        INFOPLIST_FILE: Info/LatinKeyboard.plist
+    dependencies:
+      - package: Shared
+        product: KeyboardUI
+  QwertyKeyboardExtension:
+    type: app-extension
+    platform: iOS
+    sources: [Sources/QwertyKeyboard]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.balikeyboard.qwerty
+        INFOPLIST_FILE: Info/QwertyKeyboard.plist
+    dependencies:
+      - package: Shared
+        product: KeyboardUI

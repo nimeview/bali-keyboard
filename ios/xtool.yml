@@ -1,0 +1,9 @@
+version: 1
+bundleID: dev.balikeyboard
+product: BaliKeyboard
+infoPath: Info/App.plist
+extensions:
+  - product: LatinKeyboard
+    infoPath: Info/LatinKeyboard.plist
+  - product: QwertyKeyboard
+    infoPath: Info/QwertyKeyboard.plist

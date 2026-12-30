@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="step_enable">1. Включить или выключить клавиатуры</string>
+    <string name="step_choose">2. Выбрать клавиатуру</string>
+    <string name="try_hint">Попробуйте напечатать здесь</string>
+    <string name="settings">Настройки</string>
+    <string name="opt_readings">Чтение над подсказками</string>
+    <string name="opt_keep_latin">Bali Latin: оставлять латиницу, подсказывать слова</string>
+    <string name="opt_autocorrect">Исправлять опечатки</string>
+    <string name="opt_learn">Запоминать мои слова</string>
+    <string name="about">Клавиатура работает без интернета: у неё нет такого разрешения.\n\nПунктиром отмечены написания, которые построены по правилам и никем не проверены.\n\nСлова: балийские Википедия, Викитека и Wiktionary (CC BY-SA 4.0), FineWeb-2 (ODC-By), Kamus Bali–Indonesia, Balai Bahasa Bali, 2016 (CC BY-NC 4.0). Список смайликов: Unicode 17.0 (Unicode License v3). Шрифт: Noto Sans Balinese (OFL 1.1). Раскладка QWERTY основана на Aksara Bali от PanLex (MIT).</string>
+    <string name="key_shift">Shift</string>
+    <string name="key_backspace">Удалить</string>
+    <string name="key_enter">Ввод</string>
+    <string name="key_next">Следующая клавиатура</string>
+    <string name="key_space">Пробел</string>
+    <string name="key_symbols">Символы</string>
+    <string name="not_verified">не проверено</string>
+    <string name="on">включена</string>
+    <string name="off">выключена</string>
+    <string name="hints">Латиница на клавишах Bali QWERTY</string>
+    <string name="hints_sound">Звук: ta, tha, ṭa</string>
+    <string name="hints_key">Клавиша компьютера: t, r, x</string>
+    <string name="hints_none">Не показывать</string>
+    <string name="forget">Забыть все слова</string>
+    <string name="forget_question">Забыть все слова?</string>
+    <string name="forget_word">Забыть слово</string>
+    <string name="key_emoji">Смайлики</string>
+    <string name="key_letters">Буквы</string>
+    <string name="emoji_recent">Недавние</string>
+    <string name="emoji_people">Смайлики и люди</string>
+    <string name="emoji_nature">Животные и природа</string>
+    <string name="emoji_food">Еда и напитки</string>
+    <string name="emoji_activity">Занятия</string>
+    <string name="emoji_travel">Места и транспорт</string>
+    <string name="emoji_objects">Предметы</string>
+    <string name="emoji_symbols">Символы</string>
+    <string name="emoji_flags">Флаги</string>
+</resources>

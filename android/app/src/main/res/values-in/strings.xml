@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="step_enable">1. Aktifkan atau nonaktifkan papan ketik</string>
+    <string name="step_choose">2. Pilih papan ketik</string>
+    <string name="try_hint">Coba ketik di sini</string>
+    <string name="settings">Setelan</string>
+    <string name="opt_readings">Tampilkan bacaan di atas saran</string>
+    <string name="opt_keep_latin">Bali Latin: tetap huruf Latin, sarankan kata</string>
+    <string name="opt_autocorrect">Perbaiki salah ketik</string>
+    <string name="opt_learn">Ingat kata saya</string>
+    <string name="about">Papan ketik ini bekerja tanpa internet dan tidak memiliki izin internet.\n\nGaris titik-titik menandai ejaan yang dibuat dengan aturan dan belum diperiksa.\n\nKata: Wikipedia, Wikisource dan Wiktionary bahasa Bali (CC BY-SA 4.0), FineWeb-2 (ODC-By), Kamus Bali–Indonesia, Balai Bahasa Bali, 2016 (CC BY-NC 4.0). Daftar emoji: Unicode 17.0 (Unicode License v3). Fon: Noto Sans Balinese (OFL 1.1). Tata letak QWERTY berdasarkan Aksara Bali dari PanLex (MIT).</string>
+    <string name="key_shift">Shift</string>
+    <string name="key_backspace">Hapus</string>
+    <string name="key_enter">Enter</string>
+    <string name="key_next">Papan ketik berikutnya</string>
+    <string name="key_space">Spasi</string>
+    <string name="key_symbols">Simbol</string>
+    <string name="not_verified">belum diperiksa</string>
+    <string name="on">aktif</string>
+    <string name="off">nonaktif</string>
+    <string name="hints">Huruf Latin pada tombol Bali QWERTY</string>
+    <string name="hints_sound">Bunyi: ta, tha, ṭa</string>
+    <string name="hints_key">Tombol komputer: t, r, x</string>
+    <string name="hints_none">Tidak ditampilkan</string>
+    <string name="forget">Lupakan semua kata</string>
+    <string name="forget_question">Lupakan semua kata?</string>
+    <string name="forget_word">Lupakan kata</string>
+    <string name="key_emoji">Emoji</string>
+    <string name="key_letters">Huruf</string>
+    <string name="emoji_recent">Terbaru</string>
+    <string name="emoji_people">Smiley dan orang</string>
+    <string name="emoji_nature">Hewan dan alam</string>
+    <string name="emoji_food">Makanan dan minuman</string>
+    <string name="emoji_activity">Aktivitas</string>
+    <string name="emoji_travel">Perjalanan dan tempat</string>
+    <string name="emoji_objects">Benda</string>
+    <string name="emoji_symbols">Simbol</string>
+    <string name="emoji_flags">Bendera</string>
+</resources>
