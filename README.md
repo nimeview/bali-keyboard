@@ -1,6 +1,6 @@
 # Bali Keyboard
 
-[Русский](README.ru.md)
+[Bahasa Indonesia](README.id.md) · [Русский](README.ru.md)
 
 A free, open-source keyboard for the Balinese language on iPhone and Android. Type with Latin letters and get Balinese script (**Aksara Bali**), or type the script directly.
 
@@ -57,7 +57,7 @@ What to install first, tests and release files: [docs/building.md](docs/building
 | `android/`, `ios/` | the apps |
 | `layouts/` | keyboard layouts in JSON |
 | `data/`, `packer/` | word packs, the emoji list and the programs that build them |
-| `docs/` | research, design and plans (in Russian) |
+| `docs/` | research, design and architecture (in Russian) |
 
 ## Licences
 The code is MIT. The word packs have their own licences: `wiki` is CC BY-SA 4.0, `kamus` is **CC BY-NC 4.0 (no commercial use)**. The release files contain both. The keyboard also works without `kamus`. All sources and components: [THIRD-PARTY.md](THIRD-PARTY.md).
